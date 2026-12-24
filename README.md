@@ -1,4 +1,4 @@
-# AgencePilot 3.2.0 — version indépendante
+# AgencePilot 3.3.0 — version indépendante
 
 Logiciel de gestion d'agence : clients, dossiers, tâches, contacts, publicités,
 prix des services, paiements et dépenses, plusieurs monnaies, équipe, espaces séparés.
@@ -91,3 +91,11 @@ transfère pas d'argent. Les fichiers de sauvegarde ne sont pas chiffrés par
 l'application. Les tests de logique sont effectués sur données fictives et les
 autorisations SQL ont été vérifiées ; le premier accès réel et la restauration
 doivent être vérifiés avec le propriétaire avant d'utiliser des données sensibles.
+
+## Nouveautés 3.3
+- Finances et fiche client : devis et factures simples en PDF, enregistrés séparément des encaissements. Les documents sont conservés et peuvent être annulés. Le modèle doit être adapté aux mentions réglementaires applicables à votre agence. Le logo actuel est utilisé lors du téléchargement.
+- Finances et fiche client : planifier jusqu'à 12 tranches sur un prix existant. Les paiements liés au prix diminuent automatiquement les tranches les plus anciennes. Si le prix ou la monnaie change, les échéances sont effacées et doivent être replanifiées. L'argent à recevoir plus tard n'est pas rappelé avant d'être dû.
+- À faire : rendez-vous, éléments manquants de la liste de chaque procédure, échéances de paiement des 7 prochains jours. WhatsApp ouvre un message prérempli : l'agent vérifie le destinataire et confirme l'envoi.
+- Paramètres : logo et coordonnées sur les documents, historique des 200 dernières modifications depuis la mise à jour. La direction peut aussi voir cet historique dans Finances.
+- Actualisation en arrière-plan sur l'accueil toutes les 30 secondes lorsque l'onglet est visible, sans écraser un formulaire en cours. Les conflits d'enregistrement restent protégés par le numéro de version.
+- Pas de stockage des fichiers de passeport ni d'espace client ou de WhatsApp automatique dans cette version.
