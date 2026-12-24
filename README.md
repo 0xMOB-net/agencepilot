@@ -1,4 +1,4 @@
-# AgencePilot 3.3.0 — version indépendante
+# AgencePilot 3.3.1 — version indépendante
 
 Logiciel de gestion d'agence : clients, dossiers, tâches, contacts, publicités,
 prix des services, paiements et dépenses, plusieurs monnaies, équipe, espaces séparés.
@@ -99,3 +99,6 @@ doivent être vérifiés avec le propriétaire avant d'utiliser des données sen
 - Paramètres : logo et coordonnées sur les documents, historique des 200 dernières modifications depuis la mise à jour. La direction peut aussi voir cet historique dans Finances.
 - Actualisation en arrière-plan sur l'accueil toutes les 30 secondes lorsque l'onglet est visible, sans écraser un formulaire en cours. Les conflits d'enregistrement restent protégés par le numéro de version.
 - Pas de stockage des fichiers de passeport ni d'espace client ou de WhatsApp automatique dans cette version.
+
+## Correctif 3.3.1
+Reçus simplifiés : montant payé, client, date, service, mode, référence et identité de l’agence. Les fonds destinés aux frais du dossier restent clairement identifiés. Les devis et factures sont des documents distincts du reçu. Aucun changement de base de données.
