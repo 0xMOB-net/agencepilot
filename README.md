@@ -1,2 +1,93 @@
-# agencepilot
-AgencePilot — gestion des dossiers, clients et finances des agences de voyage
+# AgencePilot 3.2.0 — version indépendante
+
+Logiciel de gestion d'agence : clients, dossiers, tâches, contacts, publicités,
+prix des services, paiements et dépenses, plusieurs monnaies, équipe, espaces séparés.
+
+## Hébergement
+
+Site publié sur https://0xmob-net.github.io/agencepilot/ (branche main, racine du dépôt).
+La version compilée se trouve à la racine du dépôt et le code source complet
+dans agencepilot-source.zip. Les dossiers privés restent dans Supabase. Ne jamais
+placer de secret, sauvegarde de dossiers ou données clients dans le dépôt public.
+
+## Connexion et premier compte
+
+Dans le [nouveau projet Supabase AgencePilot](https://supabase.com/dashboard/project/bupgacrozfsnecjexnrf):
+- Authentication > URL Configuration : définir Site URL sur
+  `https://0xmob-net.github.io/agencepilot/` et ajouter cette même adresse aux Redirect URLs.
+- Authentication > Sign In / Providers > Email : garder **Confirm email activé**.
+  La confirmation d'adresse est indispensable pour empêcher une personne de prétendre
+  être un membre de l'agence. Ne jamais désactiver cette protection si les inscriptions
+  publiques sont permises.
+- Le responsable approuvé dans la base peut créer son compte depuis le site et
+  confirmer son adresse par e-mail. Pour une inscription sans e-mail automatique,
+  le responsable doit créer manuellement un compte dans Authentication > Users >
+  Add user > Create new user, avec une adresse vérifiée par lui, et ne pas ouvrir
+  d'inscriptions non vérifiées. Il choisit lui-même son mot de passe.
+- Une fois connecté, créer l'espace « Passerelle Études » ou le nom souhaité.
+- Pour chaque collaborateur, créer son compte de connexion de façon vérifiée, puis
+  l'ajouter dans Paramètres de l'agence avec la même adresse e-mail et le rôle voulu.
+  Seuls les comptes propriétaires autorisés dans la table serveur peuvent créer
+  une nouvelle agence. Le compte d'une personne non autorisée n'accède à aucun dossier.
+
+## Importer les dossiers de la V3 ChatGPT si nécessaire
+1. Dans l'ancienne application, Paramètres > Télécharger la sauvegarde.
+2. Dans le nouvel espace vide : Paramètres > Importer une ancienne sauvegarde.
+3. Vérifier les dossiers, les prix, les paiements et les accès de l'équipe.
+4. Supprimer la copie locale de la sauvegarde lorsqu'elle n'est plus nécessaire
+   ou la conserver dans un emplacement protégé, jamais dans le dépôt GitHub.
+
+L'ancien site et sa base ne sont pas supprimés, et les données ne sont pas
+automatiquement transférées.
+
+## Développement et mises à jour
+
+Node.js 22.13+ (Node 24 recommandé).
+```bash
+npm ci
+npm test
+npm run release
+```
+
+Le résultat compilé se trouve dans docs/. Lancer `bash publier.sh`
+pour publier le contenu compilé et une archive à jour du code source
+sur la branche main du dépôt existant, sans modifier la base.
+`npm run dev` utilise la base de production par défaut ; utiliser un projet
+de test et .env.local pour les essais de saisie.
+
+Pour déplacer la base, créer un projet dédié, exécuter le SQL dans
+`supabase/migrations/`, déployer la fonction `agencepilot` avec la CLI Supabase
+officielle (ou via le connecteur), autoriser uniquement les comptes propriétaires
+vérifiés dans `agencepilot_owner_access`, puis changer les paramètres publics.
+L'authentification JWT est vérifiée par le code de la fonction sur chaque demande.
+
+## Reçus de paiement (3.2)
+- Dans une fiche client ou Finances, enregistrez un paiement reçu (service de
+  l'agence ou fonds confiés pour les frais du client). Le reçu s'ouvre après
+  confirmation de l'enregistrement par le serveur.
+- Dans Finances > Reçus, ou l'historique du client, le bouton Reçu permet de
+  retrouver le document. Il reprend le paiement enregistré, avec une référence
+  stable, le nom de l'agence et du client, le montant, le motif, la date et le mode.
+- PDF + WhatsApp télécharge le PDF et ouvre la conversation du numéro choisi
+  avec un message préparé ; joindre le PDF puis confirmer l'envoi. Le partage
+  de fichier du téléphone est également disponible si le navigateur le permet.
+- Le PDF est fabriqué localement, sans URL publique ni fichier stocké en ligne.
+  Aucun reçu n'est émis pour une dépense, un remboursement ou un paiement
+  effectué directement auprès d'un organisme tiers.
+- La direction et le propriétaire ont seuls accès aux reçus, comme aux finances.
+  Le registre de paiements est la source de vérité : une correction produit un
+  reçu corrigé de même référence, sans archive indépendante des anciennes versions.
+  Conservez les PDF déjà remis et prévenez le client en cas de correction.
+
+## Installation sur téléphone
+Ouvrir l'adresse publiée dans Chrome Android puis menu > Installer l'application
+ou Ajouter à l'écran d'accueil. Sur iPhone : Safari > Partager > Sur l'écran d'accueil.
+Aucune publication Play Store nécessaire. Une connexion Internet reste nécessaire ;
+aucun dossier client n'est mis en cache par le service worker.
+
+## Limites de cette version
+Les paiements sont seulement enregistrés dans le registre ; l'application ne
+transfère pas d'argent. Les fichiers de sauvegarde ne sont pas chiffrés par
+l'application. Les tests de logique sont effectués sur données fictives et les
+autorisations SQL ont été vérifiées ; le premier accès réel et la restauration
+doivent être vérifiés avec le propriétaire avant d'utiliser des données sensibles.
