@@ -102,3 +102,6 @@ doivent être vérifiés avec le propriétaire avant d'utiliser des données sen
 
 ## Correctif 3.3.1
 Reçus simplifiés : montant payé, client, date, service, mode, référence et identité de l’agence. Les fonds destinés aux frais du dossier restent clairement identifiés. Les devis et factures sont des documents distincts du reçu. Aucun changement de base de données.
+
+## Version 3.4 — vitrine publique
+La vitrine de Balde & Co Travel est accessible à l'adresse `voyages.html`, sans compte. Elle présente Passerelle Études, les services, les destinations et les contacts WhatsApp. Le bouton « Espace agence » ouvre l'outil de gestion, toujours protégé par connexion. Les informations de la vitrine sont éditables dans `public/voyages.html` ; elles sont statiques, indépendantes de la base, et ne publient aucune donnée des espaces de gestion. Les photos sont des illustrations issues des supports de communication de l'agence. Les tarifs et calendriers susceptibles de changer ne sont pas publiés. Aucun changement de base de données.
