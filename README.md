@@ -1,4 +1,4 @@
-# AgencePilot 3.4 — version indépendante
+# AgencePilot 3.7 — version indépendante
 
 Logiciel de gestion d'agence : clients, dossiers, tâches, contacts, publicités,
 prix des services, paiements et dépenses, plusieurs monnaies, équipe, espaces séparés.
@@ -111,3 +111,27 @@ Dans le menu « Vitrine publique », le propriétaire ou la direction peut modif
 Chaque espace dispose d’un lien distinct, accessible sans compte. Les vitrines ne sont pas un accès aux dossiers clients. La page affiche uniquement les données éditoriales publiées et contacte Supabase avec sa clé publique.
 Migration : `supabase/migrations/20261226000100_vitrines.sql` (RLS, séparation brouillon/public, contrôle propriétaire/direction, édition concurrente). Les nouvelles agences démarrent vides. Les tests de navigateur utilisent exclusivement des données fictives.
 Les photos sont choisies parmi les illustrations disponibles ; pas encore de téléversement personnalisé.
+
+### V3.6 – Vitrine commerciale
+
+Nouvelle présentation responsive : destinations en premier, appels au contact, cartes de tarifs avec échéances distinctes, actualités et questions fréquentes. Pour ajouter une question, créer une actualité dont le titre se termine par « ? », sans tarif ni date et non mise en avant. Une ligne `Source : https://…` dans une description devient un lien externe HTTPS. Les informations de chaque agence restent modifiables depuis son espace ; aucune donnée d’agence non publiée ne figure dans les sources.
+
+## Nouveautés 3.7 — vitrine commerciale
+- Destinations illustrées, descriptions à listes (une ligne précédée de « - »),
+  dates séparées et frais versés aux organismes distingués du prix de l’agence.
+- Photos/affiches : choisissez une illustration fournie ou importez une image
+  PNG, JPEG ou WebP. Compression en WebP/JPEG, 1600 px, 2 Mo maximum.
+  Le bucket `agencepilot-vitrine-media` ne contient que des médias publicitaires :
+  tout fichier importé est accessible à qui connaît son URL, même avant la
+  publication. Ne pas importer de pièces de dossier ou de photos privées.
+  Le retrait d'une rubrique retire son affichage, pas le fichier public stocké.
+  Les propriétaires et administrateurs vérifiés ne peuvent importer que dans
+  le dossier de leur propre agence. Aucune clé secrète côté client.
+- L'accès à la gestion n'apparaît plus comme un lien public. Cinq clics successifs
+  sur le nom de l'agence dans le pied de page ouvrent l'espace de connexion.
+  Le lien direct index.html reste utilisable. Ce raccourci ne remplace jamais
+  l'authentification ni les contrôles d'accès.
+- Les illustrations de destinations générées sont représentatives, non des
+  photographies certifiées d'établissements partenaires.
+- Les textes spécifiques, photos, échéances et tarifs sont éditables ; les
+  libellés de navigation et boutons restent communs à toutes les agences.
