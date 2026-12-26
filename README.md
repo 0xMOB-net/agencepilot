@@ -105,3 +105,9 @@ Reçus simplifiés : montant payé, client, date, service, mode, référence et 
 
 ## Version 3.4 — vitrine publique
 La vitrine de Balde & Co Travel est accessible à l'adresse `voyages.html`, sans compte. Elle présente Passerelle Études, les services, les destinations et les contacts WhatsApp. Le bouton « Espace agence » ouvre l'outil de gestion, toujours protégé par connexion. Les informations de la vitrine sont éditables dans `public/voyages.html` ; elles sont statiques, indépendantes de la base, et ne publient aucune donnée des espaces de gestion. Les photos sont des illustrations issues des supports de communication de l'agence. Les tarifs et calendriers susceptibles de changer ne sont pas publiés. Aucun changement de base de données.
+
+## 3.5 — Vitrines indépendantes
+Dans le menu « Vitrine publique », le propriétaire ou la direction peut modifier le nom commercial, le slogan, les coordonnées, le thème, la photo d’accueil, les services, destinations, tarifs et annonces. Chaque rubrique peut être masquée, réordonnée ou mise en avant. « Enregistrer le brouillon » n’altère pas la publication ; « Publier » remplace le contenu public ; « Retirer du site » conserve le brouillon.
+Chaque espace dispose d’un lien distinct, accessible sans compte. Les vitrines ne sont pas un accès aux dossiers clients. La page affiche uniquement les données éditoriales publiées et contacte Supabase avec sa clé publique.
+Migration : `supabase/migrations/20261226000100_vitrines.sql` (RLS, séparation brouillon/public, contrôle propriétaire/direction, édition concurrente). Les nouvelles agences démarrent vides. Les tests de navigateur utilisent exclusivement des données fictives.
+Les photos sont choisies parmi les illustrations disponibles ; pas encore de téléversement personnalisé.
