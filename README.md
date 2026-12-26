@@ -1,4 +1,4 @@
-# AgencePilot 3.3.1 — version indépendante
+# AgencePilot 3.4 — version indépendante
 
 Logiciel de gestion d'agence : clients, dossiers, tâches, contacts, publicités,
 prix des services, paiements et dépenses, plusieurs monnaies, équipe, espaces séparés.

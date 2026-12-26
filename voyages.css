@@ -44,3 +44,16 @@ h2{font-size:clamp(29px,3.8vw,42px);font-weight:770}.muted{color:var(--muted);ma
 @media(max-width:640px){html{scroll-padding-top:114px}.wrap{width:calc(100% - 28px)}.header-inner{flex-wrap:wrap;gap:0;min-height:0;padding:11px 0 7px}.wordmark{gap:8px}.wordmark b{font-size:14px}.wordmark small{font-size:10px}.monogram{width:37px;height:37px;font-size:22px}.staff{font-size:11px;padding:7px 10px}.header nav{width:100%;justify-content:space-around;order:3;gap:10px;font-size:13px;margin-top:8px;border-top:1px solid var(--line);padding-top:7px}.header nav a{padding:3px 4px}.hero{padding-block:14px 20px;display:flex;flex-direction:column;gap:15px;align-items:stretch}.hero-copy{padding:6px 0 0}.brandline{font-size:10px;margin-bottom:12px}h1{font-size:clamp(53px,14vw,76px);margin-bottom:15px}.intro{font-size:16px}.hero-actions{margin-top:18px;display:grid;grid-template-columns:1fr;gap:9px}.hero-actions .button{min-height:44px}.hero-mark{margin-top:17px;padding-top:12px}.hero-visual{min-height:0;aspect-ratio:1.65;border-radius:16px}.hero-visual img{object-position:50% 53%}.image-label{padding:28px 14px 12px}.image-label span{font-size:15px}.image-label small{font-size:11px}.section{padding-block:32px}.section-heading{margin-bottom:17px}.eyebrow{font-size:10px;margin-bottom:8px}.services{gap:9px}.service{border-radius:12px;padding:13px;gap:8px}.service-icon{width:35px;height:35px;font-size:20px;border-radius:8px}.service h3{font-size:17px}.service p{font-size:13px}.service a{font-size:12px}.destination-grid{grid-template-columns:1fr;gap:13px}.dest-photo{aspect-ratio:2.08}.dest-copy{padding:13px 16px 16px;gap:7px}.dest-copy h3{font-size:21px}.other-grid{gap:8px}.other{gap:6px;padding:10px;font-size:13px}.other .flag{font-size:22px}.other small{font-size:10px}.contact-panel{padding:23px 17px;border-radius:16px;gap:18px}.contact-panel p:not(.eyebrow){font-size:14px}.contact-actions .button{font-size:12px;padding-inline:8px}.footer-inner{align-items:flex-start;flex-direction:column;gap:9px}.smallprint{line-height:1.5}}
 @media(max-width:340px){.staff{padding:5px 8px;font-size:10px}.wordmark b{font-size:12px}.services,.other-grid{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+
+/* Contenir le contenu (notamment les images) dans les colonnes sur petits écrans. */
+.hero-copy,.hero-visual,.service,.destination,.dest-photo,.dest-copy,.other,
+.contact-panel>div,.contact-actions,.hero-actions,.section-heading>div,
+.wordmark>span,.footer-inner>div{min-width:0;max-width:100%}
+.hero{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr)}
+.contact-panel{grid-template-columns:minmax(0,1fr) minmax(0,.9fr)}
+.contact-actions{grid-template-columns:minmax(0,1fr)}
+.hero-actions .button,.contact-actions .button,.service a,.dest-link,.other,.hero-mark,.footer a{overflow-wrap:anywhere;white-space:normal;min-width:0;max-width:100%}
+.dest-photo img{width:100%;max-width:100%;height:100%;min-width:0}
+@media(max-width:900px){.contact-panel{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.hero-actions,.destination-grid{grid-template-columns:minmax(0,1fr)}.header nav{min-width:0}.hero-visual{width:100%}}
+@media(max-width:340px){.services,.other-grid{grid-template-columns:minmax(0,1fr)}}
