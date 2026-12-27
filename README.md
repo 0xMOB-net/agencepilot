@@ -145,3 +145,9 @@ Nouvelle présentation responsive : destinations en premier, appels au contact, 
 ### V3.9 — Vitrine compacte et billets
 
 Navigation courte, photo moins haute, cartes et tarifs resserrés, mise en page téléphone. La rubrique Billets permet de créer une offre avec trajet, compagnie, bagages, prix, dates et conditions, puis de la publier ou de la masquer.
+
+### V3.10 — Vitrine, échéances et devis de vol
+
+- Les actualités visibles avec dates et « Mettre en avant » alimentent un bandeau cliquable en haut de page (4 maximum).
+- Photos de Dubaï, Doha et Shanghai disponibles dans le choix d'images de chaque agence ; illustrations générées, non photographies contractuelles.
+- Cartes alignées, navigation et contenus adaptés aux petits écrans. Le formulaire de devis prépare une demande sur WhatsApp sans encaisser ni réserver un vol.
