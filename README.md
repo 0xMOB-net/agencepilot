@@ -151,3 +151,7 @@ Navigation courte, photo moins haute, cartes et tarifs resserrés, mise en page 
 - Les actualités visibles avec dates et « Mettre en avant » alimentent un bandeau cliquable en haut de page (4 maximum).
 - Photos de Dubaï, Doha et Shanghai disponibles dans le choix d'images de chaque agence ; illustrations générées, non photographies contractuelles.
 - Cartes alignées, navigation et contenus adaptés aux petits écrans. Le formulaire de devis prépare une demande sur WhatsApp sans encaisser ni réserver un vol.
+
+### V3.11 — Prix alignés et vitrine compacte
+
+Les montants des cartes d’une même ligne utilisent des lignes de grille partagées. Sur téléphone, chaque carte prend uniquement la place de son contenu. Les photos et encadrés restent lisibles.
