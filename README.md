@@ -1,4 +1,4 @@
-# AgencePilot 3.7 — version indépendante
+# AgencePilot 3.8 — version indépendante
 
 Logiciel de gestion d'agence : clients, dossiers, tâches, contacts, publicités,
 prix des services, paiements et dépenses, plusieurs monnaies, équipe, espaces séparés.
@@ -129,9 +129,15 @@ Nouvelle présentation responsive : destinations en premier, appels au contact, 
   le dossier de leur propre agence. Aucune clé secrète côté client.
 - L'accès à la gestion n'apparaît plus comme un lien public. Cinq clics successifs
   sur le nom de l'agence dans le pied de page ouvrent l'espace de connexion.
-  Le lien direct index.html reste utilisable. Ce raccourci ne remplace jamais
+  Le lien direct gestion.html reste utilisable. Ce raccourci ne remplace jamais
   l'authentification ni les contrôles d'accès.
 - Les illustrations de destinations générées sont représentatives, non des
   photographies certifiées d'établissements partenaires.
 - Les textes spécifiques, photos, échéances et tarifs sont éditables ; les
   libellés de navigation et boutons restent communs à toutes les agences.
+
+### V3.8 — Accueil public et voyages
+- Le lien principal ouvre la vitrine sans compte ; l'ancienne adresse voyages.html reste utilisable.
+- La gestion et la PWA installée ouvrent gestion.html. Le bouton Voir la vitrine ouvre un autre onglet et conserve la session.
+- Rubriques Voyages et tourisme et Billets d’avion modifiables depuis Vitrine publique. Les offres de vols sont renseignées par l'agence (prix, trajet, dates, conditions, photo) ; aucune émission automatique ni disponibilité temps réel.
+- Les informations publiques sont distinctes des dossiers clients et des finances. Aucune migration nécessaire.
