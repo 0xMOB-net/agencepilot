@@ -155,3 +155,6 @@ Navigation courte, photo moins haute, cartes et tarifs resserrés, mise en page 
 ### V3.11 — Prix alignés et vitrine compacte
 
 Les montants des cartes d’une même ligne utilisent des lignes de grille partagées. Sur téléphone, chaque carte prend uniquement la place de son contenu. Les photos et encadrés restent lisibles.
+
+### V3.12 — Vitrine et marketing
+Dans Vitrine publique → Marketing : points forts, formulaire WhatsApp, bandeau, témoignages autorisés, Facebook, référencement, statistiques agrégées. Date de fin pour annonces et billets (jour UTC inclus). Les compteurs ne représentent pas des visiteurs uniques ou ventes ; aucun identifiant, cookie ou contenu de message n’est envoyé aux compteurs. Les aperçus des réseaux qui ignorent JavaScript peuvent garder les métadonnées statiques du site principal. Appliquer la migration 20261227233000 avant publication.
