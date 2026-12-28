@@ -158,3 +158,8 @@ Les montants des cartes d’une même ligne utilisent des lignes de grille parta
 
 ### V3.12 — Vitrine et marketing
 Dans Vitrine publique → Marketing : points forts, formulaire WhatsApp, bandeau, témoignages autorisés, Facebook, référencement, statistiques agrégées. Date de fin pour annonces et billets (jour UTC inclus). Les compteurs ne représentent pas des visiteurs uniques ou ventes ; aucun identifiant, cookie ou contenu de message n’est envoyé aux compteurs. Les aperçus des réseaux qui ignorent JavaScript peuvent garder les métadonnées statiques du site principal. Appliquer la migration 20261227233000 avant publication.
+
+### V3.13 — vitrine simplifiée
+- Le formulaire de devis de vol est indépendant de la liste des billets disponibles. L'agence peut modifier son texte et le désactiver dans Vitrine publique → Billets d’avion. Aucun billet fictif n’est nécessaire : l'espace d'offres public n'apparaît qu'à partir d'une offre bien réelle.
+- Les cartes d'études restent sur une grille éditoriale cohérente lorsque quatre destinations sont affichées. Les services et les formulaires restent adaptés aux petits écrans.
+- La rubrique de devis utilise un élément réservé `billets-devis` dans le modèle existant ; il n'est pas compté dans les billets et les autres données de l'agence ne sont pas modifiées.
