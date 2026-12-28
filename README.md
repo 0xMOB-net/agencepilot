@@ -163,3 +163,9 @@ Dans Vitrine publique → Marketing : points forts, formulaire WhatsApp, bandeau
 - Le formulaire de devis de vol est indépendant de la liste des billets disponibles. L'agence peut modifier son texte et le désactiver dans Vitrine publique → Billets d’avion. Aucun billet fictif n’est nécessaire : l'espace d'offres public n'apparaît qu'à partir d'une offre bien réelle.
 - Les cartes d'études restent sur une grille éditoriale cohérente lorsque quatre destinations sont affichées. Les services et les formulaires restent adaptés aux petits écrans.
 - La rubrique de devis utilise un élément réservé `billets-devis` dans le modèle existant ; il n'est pas compté dans les billets et les autres données de l'agence ne sont pas modifiées.
+
+### V3.14 — Catalogue évolutif
+- Pas de plafond de 60 éléments : ajouter des destinations et billets depuis chaque rubrique. Recherche et pages de 20 dans l’administration, affichage progressif de 8 cartes sur la vitrine.
+- Lien « Autre destination » dans les études et voyages, formulaire WhatsApp prérempli. Les boutons et libellés de navigation restent communs.
+- Les frais de l’agence sont séparés des autres coûts du projet. Les actualités et questions restent éditables.
+- Appliquer la migration `20261228035000_agencepilot_catalogue.sql` avant mise en production. Une garde de taille de 5 Mo par vitrine protège la base ; au-delà, un catalogue en tables dédiées sera préférable.
