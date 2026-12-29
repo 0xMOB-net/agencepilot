@@ -169,3 +169,8 @@ Dans Vitrine publique → Marketing : points forts, formulaire WhatsApp, bandeau
 - Lien « Autre destination » dans les études et voyages, formulaire WhatsApp prérempli. Les boutons et libellés de navigation restent communs.
 - Les frais de l’agence sont séparés des autres coûts du projet. Les actualités et questions restent éditables.
 - Appliquer la migration `20261228035000_agencepilot_catalogue.sql` avant mise en production. Une garde de taille de 5 Mo par vitrine protège la base ; au-delà, un catalogue en tables dédiées sera préférable.
+
+### V3.15 — Accès à la gestion
+- Trois clics rapprochés sur le nom de l’agence dans l’en-tête ouvrent gestion.html. Un ou deux clics conservent la navigation vers l’accueil. Le pied de page ne sert plus de raccourci.
+- La connexion et les contrôles d’accès restent obligatoires ; ce raccourci ne constitue pas un contrôle de sécurité.
+- Présentation plus internationale ; les informations spécifiques au départ ou aux formalités et les coordonnées restent modifiables depuis la vitrine.
