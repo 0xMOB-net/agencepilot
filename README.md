@@ -174,3 +174,9 @@ Dans Vitrine publique → Marketing : points forts, formulaire WhatsApp, bandeau
 - Trois clics rapprochés sur le nom de l’agence dans l’en-tête ouvrent gestion.html. Un ou deux clics conservent la navigation vers l’accueil. Le pied de page ne sert plus de raccourci.
 - La connexion et les contrôles d’accès restent obligatoires ; ce raccourci ne constitue pas un contrôle de sécurité.
 - Présentation plus internationale ; les informations spécifiques au départ ou aux formalités et les coordonnées restent modifiables depuis la vitrine.
+
+### V3.16 — Vitrine commune et navigation
+- Balde & Co Travel et Passerelle Études utilisent le même catalogue public, sans fusionner leurs clients, finances ni équipes.
+- L’édition commune reste réservée aux comptes disposant des droits de gestion de la vitrine principale ; chaque autre agence garde son site indépendant.
+- L’espace actif est visible dans l’en-tête et mémorisé par compte sur l’appareil ; accès direct au changement d’espace sur mobile.
+- Si une vitrine n’est pas publiée, le responsable est dirigé vers son éditeur. Un contrôle signale les coordonnées déjà utilisées avant de créer un client.
